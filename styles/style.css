@@ -1,0 +1,72 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+
+h1{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: 102px;
+}
+h1 span{
+    text-decoration: underline blue;
+}
+
+#Products{
+    width: 100%;
+    padding: 0 102px;
+    display: grid;
+    grid-template-rows: 1fr 1fr ;
+    row-gap: 12px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 12px;
+   
+    
+}
+    
+.iphone {
+    min-width: 0;
+    border-radius: 6px;
+    position: relative; 
+    padding: 12px;
+    border: 1px;
+    background-color: #32323232;
+    .mobile{
+        width: 100%;
+        border: 1px;
+        border-radius: 6px;
+    }
+
+    
+    
+
+}
+.iphone::after{
+    content: "SALE";
+    color: red;
+    font-weight: lighter;
+    position: absolute;
+    top: 15px;
+    bottom: 0;
+    left: 15px;
+    right: 0;
+    
+}
+.iphone p {
+    color:#323232;
+
+}
+#span-1{
+    color: green;
+}
+#span-2{
+    color: red;
+}
+button{
+    img{
+        width: 100%;
+    }
+    margin-top: 15px;
+}
